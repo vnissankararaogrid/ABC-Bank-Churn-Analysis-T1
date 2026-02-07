@@ -1,0 +1,6 @@
+Hypothesis,Multiplier,Threshold,Status
+H1: Combined Risk,1.9423634383275021,3.0,   Partial
+H2: Product Count,2.1694901451788304,2.0,  Confirmed
+H3: Engagement,1.8817547064195856,2.0,   Partial
+H4: Geography,2.0086687306501547,1.5,  Confirmed
+H5: Balance Paradox,1.4959811254423478,2.0,    Rejected
